@@ -1,0 +1,7 @@
+{
+  "zone_id": "YOUR_CLOUDFLARE_ZONE_ID",
+  "own_record": "alice.chat.example.com",
+  "peer_record": "bob.chat.example.com",
+  "ttl": 60,
+  "poll_seconds": 15
+}
